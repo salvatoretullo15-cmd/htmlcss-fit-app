@@ -26,6 +26,15 @@ il bordo sinistro verde e sfondo verde molto chiaro*/
     background-color: rgba(4, 253, 4, 0.137);
     border-left: 5px solid rgb(7, 196, 7);
 }
+/*4-5. 🎯 Focus sui campi input
+Quando un campo input o select riceve il focus, 
+deve avere bordo blu e ombra blu*/
+.goal-input-group input:focus ,
+.goal-input-group select:focus{
+   border: 2px solid blue;
+   outline: none;
+   box-shadow: 0 0 8px blue;
+}
 /*6. 🔘 Miglioramenti al button
 Il button "Salva Obiettivi" deve sollevarsi di 2px 
 quando ci passi sopra il mouse,Cambiare anche il colore 

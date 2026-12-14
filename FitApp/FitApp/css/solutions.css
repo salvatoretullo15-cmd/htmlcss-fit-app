@@ -64,3 +64,29 @@ navigazione deve apparire sempre "attivo"
     background-color: #34495e;
     color: blue;
 }
+/*10. 🌟 Evidenziare la terza stat card
+Cambiare lo sfondo della terza carta statistiche 
+(minuti di allenamento) con un gradiente blu-viola 
+(non è necessario che sia identica allo screenshot di soluzione) 
+e testo bianco*/
+/*.stats-grid:last-child:hover{
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    
+    .stat-number{
+        color: white;
+    }
+    .stat-label{
+        color: white;
+    }
+}*/
+.stats-grid:last-child{
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    
+    .stat-number{
+        color: white;
+    }
+    .stat-label{
+        color: white;
+    }
+}
+

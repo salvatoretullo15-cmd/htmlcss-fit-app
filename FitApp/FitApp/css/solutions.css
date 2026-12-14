@@ -89,4 +89,10 @@ e testo bianco*/
         color: white;
     }
 }
+/*11. ⚡ Icona fulmine negli esercizi pari
+Aggiungere l'emoji "⚡" all'inizio del nome 
+degli esercizi in posizione pari (2° e 4°)*/
 
+.exercise-item:nth-child(even)::before{
+    content: "⚡";
+}

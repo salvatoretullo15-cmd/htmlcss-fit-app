@@ -19,3 +19,10 @@ secondo workout plan (Forza e Resistenza)*/
     border-left: 5px solid orange;
     background-color: rgba(255, 255, 0, 0.281);
 }
+/*3. 🟢 Bordi verdi per primo e ultimo esercizio
+Il primo e ultimo esercizio nella lista devono avere 
+il bordo sinistro verde e sfondo verde molto chiaro*/
+.exercise-item:nth-child(1), .exercise-item:nth-child(4){
+    background-color: rgba(4, 253, 4, 0.137);
+    border-left: 5px solid rgb(7, 196, 7);
+}

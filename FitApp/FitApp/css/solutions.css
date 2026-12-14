@@ -35,3 +35,19 @@ di sfondo e Aggiungere un'ombra blu*/
     background-color: blue;
     box-shadow: 0 12px 20px blue;
 }
+/*7. 📊 Percentuale nella barra di progresso
+Mostra "65%" in bianco dentro la barra di progresso, 
+allineato a destra*/
+.progress-fill{
+    display: flex;
+    align-items: center;       
+    justify-content: flex-end; 
+    padding-right: 10px;       
+    box-sizing: border-box; 
+}
+.progress-fill::after {
+    content: "65%";           
+    color: #ffffff;           
+    font-size: 12px;          
+    font-weight: bold;
+}

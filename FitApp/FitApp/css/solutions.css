@@ -1,0 +1,5 @@
+/*1.✨ Effetto hover sulle stat cardsQuando si passa il mouse sopra una qualsiasi carta statistiche, deve sollevarsi di 5px e aumentare l'ombra*/
+.stats-grid:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 20px;
+}

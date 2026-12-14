@@ -1,5 +1,21 @@
-/*1.✨ Effetto hover sulle stat cardsQuando si passa il mouse sopra una qualsiasi carta statistiche, deve sollevarsi di 5px e aumentare l'ombra*/
+/*1.✨ Effetto hover sulle stat cardsQuando si 
+passa il mouse sopra una qualsiasi carta statistiche, 
+deve sollevarsi di 5px e aumentare l'ombra*/
 .stats-grid:hover {
     transform: translateY(-5px);
     box-shadow: 0 12px 20px;
+}
+/*2. 📌 Evidenziare il secondo piano allenamento
+Aggiungere un bordo arancione a sinistra (5px) e 
+Cambiare lo sfondo in un giallo molto chiaro al 
+secondo workout plan (Forza e Resistenza)*/
+/*.workout-plan:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 12px 20px;
+    border-left: 5px solid orange;
+    background-color: rgba(255, 255, 0, 0.281);
+}*/
+.workout-plan:nth-child(3){
+    border-left: 5px solid orange;
+    background-color: rgba(255, 255, 0, 0.281);
 }
